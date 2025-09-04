@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(208, 229, 248);
+}
+h1{
+    background-color: rgb(141, 201, 219);
+    padding: 5%;
+    margin-top: 0%;
+    margin-left: 0%;
+    margin-right: 0%;
+    font-family: 'Montserrat';
+    color: rgb(228, 239, 250);
+    text-align: center;
+    font-size: 50px;
+}
+div{
+    width: 60%;
+    height: 1300px;
+    background-color: azure;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 5%;
+    margin-bottom: 5%; 
+}
+div #introducao{
+    padding-top: 60px;
+    padding-right: 90px;
+    padding-left: 90px;
+    font-family: 'Raleway';
+    color: rgb(81, 95, 131);
+    text-align: center;
+}
+div h2{
+    padding-left: 90px;
+    padding-top: 20px;
+    font-family: 'Raleway';
+    font-size: 30px;
+    color: rgb(81, 95, 131);
+}
+div .corpo{
+    padding-top: 0%;
+    padding-right: 90px;
+    padding-left: 90px;
+    font-family: 'Raleway'   
+}
